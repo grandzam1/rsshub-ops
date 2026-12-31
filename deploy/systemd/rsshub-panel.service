@@ -5,8 +5,9 @@ After=network.target
 [Service]
 Type=simple
 User=rsshub
+Group=rsshub
 WorkingDirectory=/opt/rsshub-panel
-ExecStart=/usr/bin/node server.js
+ExecStart=/usr/bin/node /opt/rsshub-panel/server.js
 Restart=on-failure
 RestartSec=5
 

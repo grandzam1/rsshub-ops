@@ -5,10 +5,10 @@ After=network.target redis-server.service
 [Service]
 Type=simple
 User=rsshub
+Group=rsshub
 WorkingDirectory=/opt/rsshub
 EnvironmentFile=/opt/rsshub/.env
-Environment=NODE_OPTIONS=--max-http-header-size=32768
-ExecStart=/usr/bin/node dist/index.mjs
+ExecStart=/usr/bin/node /opt/rsshub/dist/index.mjs
 Restart=on-failure
 RestartSec=5
 

@@ -1,0 +1,10 @@
+[Unit]
+Description=Run VPS backup once a month
+
+[Timer]
+OnCalendar=*-*-01 03:00:00 UTC
+Persistent=true
+RandomizedDelaySec=15min
+
+[Install]
+WantedBy=timers.target

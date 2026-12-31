@@ -1,0 +1,11 @@
+[Unit]
+Description=Monthly VPS backup to Google Drive (rclone)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/vps-backup.sh
+Nice=19
+IOSchedulingClass=idle
+TimeoutStartSec=2h

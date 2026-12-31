@@ -11,4 +11,4 @@ http:
     rsshub-host:
       loadBalancer:
         servers:
-          - url: http://127.0.0.1:1200
+          - url: http://127.0.0.1:11200

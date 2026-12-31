@@ -12,6 +12,10 @@ flock -n 9 || { echo "another backup is running"; exit 1; }
 
 # Only existing paths are included (relative to /).
 CANDIDATES=(
+  etc/rsshub-webshare.env
+  root/.config/rclone
+  root/.config/gh
+  root/.ssh
   docker/traefik-r8zb
   docker/rsshub-i934
   opt/rsshub
